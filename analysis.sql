@@ -1,4 +1,4 @@
--- Query 1: Sales, Profit, and Profit Margin by Category & Sub-Category
+-- Query 1. 
 SELECT 
     Category,
     Sub_Category,
@@ -8,7 +8,7 @@ SELECT
 FROM superstore
 GROUP BY Category, Sub_Category
 ORDER BY Total_Profit ASC;
--- Query 2: Impact of Discounting on Table Profitability by Region
+--Query 2. 
 SELECT 
     Region,
     COUNT(*) AS Order_Count,
@@ -19,7 +19,7 @@ FROM superstore
 WHERE Sub_Category = 'Tables'
 GROUP BY Region
 ORDER BY Total_Profit ASC;
--- Query 3: Top 5 Loss-Making States
+--Query 2.
 SELECT 
     State,
     ROUND(SUM(Sales), 2) AS Total_Sales,
