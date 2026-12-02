@@ -19,7 +19,7 @@ FROM superstore
 WHERE Sub_Category = 'Tables'
 GROUP BY Region
 ORDER BY Total_Profit ASC;
---Query 2.
+--Query 3.
 SELECT 
     State,
     ROUND(SUM(Sales), 2) AS Total_Sales,
