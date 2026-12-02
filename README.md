@@ -1,19 +1,18 @@
 # Superstore-Profit-and-Sales-Analysis
-Interactive Dashboard: View on Google Looker Studio
+## About This Project
 
-About This Project
+I analyzed the public Sample Superstore dataset from Kaggle.com (9,975 retail orders) to figure out which products and locations were actually making money versus losing money.
 
-I analyzed the public Sample Superstore dataset (9,975 retail orders) to figure out which products and locations were actually making money versus losing money.
-
-What I Did
+## What I Did
 
 Cleaned the data in Google Sheets: Checked all columns for missing values (COUNTBLANK), removed trailing empty rows, checked for duplicates, and added a Profit Margin column (=Profit / Sales).
 
 Created a Pivot Table: Grouped sales, profit, and average discounts by product sub-category and region to find where money was being lost.
 
 Built an interactive dashboard in Google Data Studio: Connected the cleaned sheet to visualize total sales, profit, margins, and regional performance with filters for Region and Category.
+Interactive Dashboard: [![View Live Report on Google Data Studio](dashboard_preview.png)](https://datastudio.google.com/s/mdCxOanILng)
 
-Key Findings
+## Key Findings
 
 Tables lose the most money: Even though Tables brings in high sales, it has the largest net profit loss—mainly because average discounts on tables are much higher than on profitable items.
 
